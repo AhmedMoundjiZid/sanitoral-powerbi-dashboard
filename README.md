@@ -1,6 +1,6 @@
 # Tableau de bord Power BI : suivi des projets Sanitoral
 
-Projet OpenClassrooms (Data Analyst) : suivi de l'avancement de 104 projets IT et Marketing, avec alertes à partir de 15 % d'écart (coût, délai, livrables).
+Projet Data Analyst : suivi de l'avancement de 104 projets IT et Marketing, avec alertes à partir de 15 % d'écart (coût, délai, livrables).
 
 ## Contexte
 Mission réalisée pour ESN Data, pour le client Sanitoral. Trois profils d'utilisateurs : directeur général, directeur régional et directeur pays.
