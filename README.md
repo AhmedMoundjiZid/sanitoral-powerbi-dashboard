@@ -8,7 +8,7 @@ Mission réalisée pour ESN Data, pour le client Sanitoral. Trois profils d'util
 ## Product Strategy Canvas
 Avant de construire le tableau de bord, j'ai formalisé les besoins des utilisateurs dans un Product Strategy Canvas : 3 profils, 9 user stories.
 
-![Product Strategy Canvas](docs/Product_Strategy_Canvas.png)
+![Product Strategy Canvas](docs/Product_Strategy_Canvas_marine.png)
 
 | Profil | Besoin principal |
 |---|---|
