@@ -10,18 +10,6 @@
 
 ---
 
-## 📑 Sommaire
-1. [Contexte](#-contexte)
-2. [Résultats clés](#-résultats-clés)
-3. [Product Strategy Canvas](#-product-strategy-canvas)
-4. [Le tableau de bord](#-le-tableau-de-bord)
-5. [Préparation des données](#-préparation-des-données)
-6. [Modèle de données](#-modèle-de-données)
-7. [Compétences](#-compétences)
-8. [Utilisation](#-utilisation)
-
----
-
 ## 🎯 Contexte
 Mission réalisée en tant que Data Analyst pour **ESN Data**, pour le client **Sanitoral** : suivre l'avancement de **104 projets IT et Marketing**, avec des alertes dès **15 % d'écart** sur le coût, les délais ou les livrables.
 
